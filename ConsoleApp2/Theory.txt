@@ -1,0 +1,120 @@
+1.	Can we use keywords as an identifier? Why?
+Answer :- No , Keywords are reserved words with predefined meaning, so using them as identifiers would cause ambiguity and syntax errors.
+
+
+ 2.Explain any 5 string operation methods 
+Answer :-
+
+Length
+Returns the number of characters in a string.
+
+string s = "Hello";
+int len = s.Length;   // 5
+
+
+ToUpper()
+Converts all characters in a string to uppercase.
+
+string s = "hello";
+string result = s.ToUpper();  // HELLO
+
+
+ToLower()
+Converts all characters in a string to lowercase.
+
+string s = "HELLO";
+string result = s.ToLower();  // hello
+
+
+Substring()
+Extracts a portion of a string from a specified position.
+
+string s = "Programming";
+string sub = s.Substring(0, 7);  // Program
+
+
+Replace()
+Replaces specified characters or words with another value.
+
+string s = "I like Java";
+string result = s.Replace("Java", "C
+
+3.  How can we manage runtime errors? 
+
+Answer:-
+
+Runtime errors occur while a program is running. In C#, they are managed using exception handling. The code that may cause an error is placed inside a try block, and the error is handled in a catch block. The finally block is used to execute code whether an error occurs or not.
+
+4. What is abstract class? 
+
+Answer:-
+An abstract class is a class we cannot create an object of. It is used as a parent class for other classes. It can contain methods that have no code and methods that have code. The child class must complete the methods that have no code.
+
+5.  What is dll? 
+
+Answer:-
+A DLL (Dynamic Link Library) in C# is a file that contains code, classes, and functions which can be used by multiple programs. It cannot run by itself and is meant to be called from other programs. DLLs help in code reuse, modular programming, and easy maintenance.
+
+6. • What is namespace? 
+
+Answer:- 
+A namespace in C# is a way to organize and group related classes, methods, and other types under a name. It helps avoid name conflicts when different parts of a program have the same class or method names.
+
+7. • What is difference between for loop and foreach loop. 
+
+Answer:-
+
+* For Loop: A for loop in C# is a control flow statement that allows a block of code to be executed repeatedly for a specific number of times. It uses a counter variable, a condition, and an increment or decrement to control the number of iterations. It is useful when you know in advance how many times you want to repeat a task.
+
+ * Foreach Loop: A foreach loop in C# is a control flow statement that is used to iterate through each element of a collection or array automatically. It does not require a counter variable, and the loop continues until all elements have been processed. It is mostly used when you want to read or access all items in a collection without modifying it.
+
+ 8. What is dictionary? Advantages of Dictionary?
+ Answer:-
+ A Dictionary is a collection that stores data in key–value pairs, where each key is unique and is used to access its corresponding value quickly.
+
+Advantages of Dictionary:
+
+Provides fast data retrieval using keys.
+
+Keys are unique, so data is well organized.
+
+Allows easy searching, adding, and removing elements.
+
+More efficient than lists when working with paired data.
+
+Improves code readability by accessing values through meaningful keys.
+
+9.How to prevent class to be instantiate? 
+Answer:-
+A class can be prevented from being instantiated by using a private constructor.
+When the constructor is private, objects of the class cannot be created from outside the class.
+This is commonly used in utility classes that contain only static members.
+Another way is to make the class abstract, which also prevents instantiation.
+
+10. What is difference between array and list? 
+
+Answer:-
+Array is a fixed-size collection of elements, whereas a List is dynamic and can grow or shrink at runtime.
+
+Arrays store elements of the same data type, and their size must be defined at the time of creation.
+
+Lists are part of System.Collections.Generic and provide methods like Add(), Remove(), and Insert().
+
+Accessing elements in an array is slightly faster because of its continuous memory allocation.
+
+Arrays are less flexible, while Lists are more convenient for operations like sorting, searching, and modifying elements.
+
+Arrays are ideal for fixed-size collections, whereas Lists are preferred when the collection size changes frequently.
+
+11. What is generics? Explain with example
+Answer:-
+Generics allow classes or methods to work with different data types while ensuring type safety.
+They reduce code duplication and eliminate the need for type casting.
+Generics improve performance by catching errors at compile time.
+
+Example:
+
+class Sample<T>
+{
+    public T data;
+}
